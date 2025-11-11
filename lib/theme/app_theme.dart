@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 class AppTheme {
-  static const Color primaryColor = Color(0xFF2C3E50);
-  static const Color primaryDark = Color(0xFF1A252F);
-  static const Color accentColor = Color(0xFF3498DB);
+  static const Color primaryColor = Color.fromARGB(255, 44, 80, 46);
+  static const Color primaryDark = Color.fromARGB(255, 54, 88, 120);
+  static const Color accentColor = Color.fromARGB(255, 33, 111, 163);
   
   static const Color backgroundColor = Color(0xFFFAFAFA);
   static const Color surfaceColor = Color(0xFFFFFFFF);
